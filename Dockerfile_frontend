@@ -1,0 +1,5 @@
+FROM nginx:alpine
+
+RUN mkdir -p /usr/share/nginx/html/media
+
+COPY ./frontend /usr/share/nginx/html
